@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Actividad 3 — Android verificado",
+      "request": "launch",
+      "type": "dart",
+      "program": "C:/Users/josse/FlutterProjects/Actividad3_Android/lib/main.dart",
+      "cwd": "C:/Users/josse/FlutterProjects/Actividad3_Android",
+      "deviceId": "emulator-5554",
+      "flutterMode": "debug"
+    }
+  ]
+}
